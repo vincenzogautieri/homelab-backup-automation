@@ -1,2 +1,46 @@
+# Operating system files
 .DS_Store
+Thumbs.db
+
+# Logs
 *.log
+*.log.*
+logs/
+
+# Credentials and secrets
+.env
+.env.*
+!.env.example
+secrets/
+credentials/
+.pbs-kuma-push-url
+
+# SSH and encryption keys
+*.key
+*.pem
+*.p12
+*.pfx
+id_rsa
+id_ed25519
+id_pbs
+
+# Runtime artifacts
+attestation.json
+.attestation-*
+pbs-backup-orchestrator.lock
+
+# Temporary and backup files
+*.bak
+*.bak-*
+*.old
+*.swp
+*~
+
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.coverage
+htmlcov/
+.venv/
+venv/

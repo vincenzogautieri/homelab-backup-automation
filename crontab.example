@@ -1,12 +1,11 @@
-# ==============================================================================
-# HOMELAB BACKUP AUTOMATION
-# ==============================================================================
+# Homelab Backup Automation — illustrative scheduling only
+# Do not install directly. Review local configuration and permissions first.
+# Use a PATH that resolves the required PVE and system commands.
+# Keep power-cycle and backup/maintenance windows separate.
+# MIN and HOUR below are placeholders; the lines are intentionally commented.
 
-# Daily PBS backup orchestration at 1:00 PM.
+# Daily backup orchestration
+# MIN HOUR * * * /usr/local/bin/backup-orchestrator.sh
 
-0 13 * * * /usr/local/bin/backup-orchestrator.sh
-
-# Power off the main Proxmox host at midnight and schedule
-# an RTC wake-up 7 hours later (25,200 seconds).
-
-00 00 * * * /usr/sbin/rtcwake -m off -s 25200
+# Optional main host power cycle — review separately
+# MIN HOUR * * * /usr/sbin/rtcwake -m off -s SECONDS
